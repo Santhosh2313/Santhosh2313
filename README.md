@@ -9,14 +9,13 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=900&lines=AI+Engineering+Student;Python+Developer;Generative+AI+%7C+Agentic+AI+Engineer;Machine+Learning+%7C+Deep+Learning;RAG+%7C+NLP+%7C+Computer+Vision;Building+Intelligent+Software+Systems;Open+Source+Contributor"/>
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=900&lines=AI+Engineering+Student;Python+Developer;Generative+AI+Engineer;Agentic+AI+Developer;Machine+Learning+%7C+Deep+Learning;RAG+%7C+NLP+%7C+Computer+Vision;Building+Intelligent+Software+Systems;Open+Source+Contributor"/>
 
 <br><br>
 
 ![](https://img.shields.io/badge/B.Tech-CSBS-6D28D9?style=for-the-badge)
-![](https://img.shields.io/badge/CGPA-8.12-4F46E5?style=for-the-badge)
 ![](https://img.shields.io/badge/IBM-SkillsBuild-7C3AED?style=for-the-badge)
-![](https://img.shields.io/badge/Applied-AI-9333EA?style=for-the-badge)
+![](https://img.shields.io/badge/Agentic-AI-9333EA?style=for-the-badge)
 
 <br>
 
@@ -41,9 +40,7 @@
 <br><br>
 
 ![](https://komarev.com/ghpvc/?username=Santhosh2313&style=flat-square&color=7C3AED)
-
 ![](https://img.shields.io/github/followers/Santhosh2313?style=flat-square&color=6D28D9)
-
 ![](https://img.shields.io/github/stars/Santhosh2313?affiliations=OWNER&style=flat-square&color=4F46E5)
 
 </div>
@@ -52,28 +49,29 @@
 
 # About Me
 
-I am an **AI Engineering student** passionate about building **production-grade intelligent software systems** that combine Artificial Intelligence, Machine Learning, and Full Stack Engineering.
+I'm **Santhosh B**, an AI Engineering student passionate about designing intelligent software systems that combine **Artificial Intelligence**, **Machine Learning**, and **Modern Software Engineering**.
 
-My primary interests lie in designing scalable AI applications, intelligent automation systems, multi-agent architectures, Retrieval-Augmented Generation (RAG), Natural Language Processing, and modern software engineering practices.
+I specialize in developing scalable AI-powered applications using **Python**, **Generative AI**, **Agentic AI**, **Retrieval-Augmented Generation (RAG)**, **Natural Language Processing**, and **Computer Vision**. I enjoy building products that bridge cutting-edge research with practical real-world applications.
 
-I enjoy transforming research ideas into practical products while continuously exploring emerging AI technologies and open-source ecosystems.
+As an open-source enthusiast, I continuously explore new technologies, contribute to innovative projects, and focus on writing clean, maintainable, and production-ready code.
 
-### Open To
+### 🚀 Open To
 
-- AI Engineering
+- Artificial Intelligence Engineering
 - Machine Learning Engineering
 - Software Engineering
+- Full Stack Development
 - Generative AI
 - Agentic AI Systems
-- Full Stack Development
-- Open Source Collaboration
-- Research & Innovation
+- Open Source Contributions
+- Research Collaborations
+- Hackathons
 
 ---
 
 # Tech Stack
 
-## Programming Languages
+## 💻 Programming Languages
 
 <div align="center">
 
@@ -83,7 +81,7 @@ I enjoy transforming research ideas into practical products while continuously e
 
 ---
 
-## Frontend Development
+## 🎨 Frontend
 
 <div align="center">
 
@@ -93,7 +91,7 @@ I enjoy transforming research ideas into practical products while continuously e
 
 ---
 
-## Backend & Databases
+## ⚙️ Backend & Databases
 
 <div align="center">
 
@@ -103,7 +101,7 @@ I enjoy transforming research ideas into practical products while continuously e
 
 ---
 
-## AI / Machine Learning
+## 🤖 Artificial Intelligence
 
 <div align="center">
 
@@ -115,17 +113,18 @@ I enjoy transforming research ideas into practical products while continuously e
 
 - Generative AI
 - Agentic AI
-- Prompt Engineering
 - Multi-Agent Systems
+- Prompt Engineering
 - Retrieval-Augmented Generation (RAG)
-- Natural Language Processing
-- Deep Learning
 - Machine Learning
+- Deep Learning
+- Natural Language Processing
 - Computer Vision
+- Responsible AI
 
 ---
 
-## Cloud • DevOps • Tooling
+## ☁️ Cloud • DevOps • Tools
 
 <div align="center">
 
@@ -138,25 +137,25 @@ I enjoy transforming research ideas into practical products while continuously e
 # AI / ML Expertise
 
 | Domain | Proficiency | Details |
-|---------|------------|---------|
-| Generative AI | ★★★★★ | Prompt Engineering, LLM Applications |
-| Agentic AI | ★★★★★ | Multi-Agent Systems & AI Workflows |
-| Machine Learning | ★★★★☆ | Classification, Regression, Prediction |
-| Deep Learning | ★★★★☆ | Neural Networks & Model Development |
-| Natural Language Processing | ★★★★☆ | Text Intelligence & Conversational AI |
-| Retrieval-Augmented Generation | ★★★★★ | Knowledge Retrieval & AI Assistants |
-| Computer Vision | ★★★★☆ | Image Processing & AI Vision Systems |
-| AI Ethics | ★★★★☆ | Responsible AI & Explainability |
-| Intelligent Automation | ★★★★★ | Workflow Automation using AI |
-| Full Stack AI Products | ★★★★★ | End-to-End AI Solution Development |
+|---------|-------------|---------|
+| Generative AI | ⭐⭐⭐⭐⭐ | Prompt Engineering, LLM Applications |
+| Agentic AI | ⭐⭐⭐⭐⭐ | Multi-Agent Systems & AI Workflows |
+| Retrieval-Augmented Generation | ⭐⭐⭐⭐⭐ | Knowledge Retrieval & AI Assistants |
+| Machine Learning | ⭐⭐⭐⭐☆ | Supervised & Unsupervised Learning |
+| Deep Learning | ⭐⭐⭐⭐☆ | Neural Networks & Model Development |
+| Natural Language Processing | ⭐⭐⭐⭐☆ | Conversational AI & Language Intelligence |
+| Computer Vision | ⭐⭐⭐⭐☆ | Image Processing & Intelligent Vision |
+| Intelligent Automation | ⭐⭐⭐⭐⭐ | AI Workflow Automation |
+| AI Product Engineering | ⭐⭐⭐⭐⭐ | End-to-End AI Application Development |
+| Responsible AI | ⭐⭐⭐⭐☆ | Ethical & Explainable AI |
 
 ---
 
 <div align="center">
 
-## Engineering Philosophy
+## 🎯 Engineering Philosophy
 
-> **"Build software that is intelligent, scalable, secure, maintainable, and capable of solving real-world problems through innovation."**
+> **"Building intelligent software that is scalable, secure, maintainable, and capable of solving real-world problems through innovation."**
 
 </div>
 
