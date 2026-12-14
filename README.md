@@ -1,6 +1,5 @@
 <!-- ========================================================= -->
-<!--                    PART 1 OF 4                           -->
-<!--      GitHub Profile README - Premium Enterprise          -->
+<!--              GitHub Profile README                       -->
 <!-- ========================================================= -->
 
 <div align="center">
@@ -44,10 +43,9 @@
 ![](https://img.shields.io/github/stars/Santhosh2313?affiliations=OWNER&style=flat-square&color=4F46E5)
 
 </div>
-
 ---
 
-# About Me
+# 👋 About Me
 
 I'm **Santhosh B**, an AI Engineering student passionate about designing intelligent software systems that combine **Artificial Intelligence**, **Machine Learning**, and **Modern Software Engineering**.
 
@@ -55,7 +53,13 @@ I specialize in developing scalable AI-powered applications using **Python**, **
 
 As an open-source enthusiast, I continuously explore new technologies, contribute to innovative projects, and focus on writing clean, maintainable, and production-ready code.
 
-### 🚀 Open To
+```text
+building  = curiosity + experimentation
+shipping  = AI research + software engineering
+learning  = never stop
+```
+
+### 🚀 Open to
 
 - Artificial Intelligence Engineering
 - Machine Learning Engineering
@@ -69,7 +73,7 @@ As an open-source enthusiast, I continuously explore new technologies, contribut
 
 ---
 
-# Tech Stack
+# 🧰 Tech Stack
 
 ## 💻 Programming Languages
 
@@ -134,7 +138,7 @@ As an open-source enthusiast, I continuously explore new technologies, contribut
 
 ---
 
-# AI / ML Expertise
+# 🧠 AI / ML Expertise
 
 | Domain | Proficiency | Details |
 |---------|-------------|---------|
@@ -151,14 +155,100 @@ As an open-source enthusiast, I continuously explore new technologies, contribut
 
 ---
 
+## 🔥 GitHub Activity
+
+<div align="center">
+
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Santhosh2313&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Santhosh2313&layout=compact&theme=tokyonight&hide_border=true"/>
+
+<br>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Santhosh2313&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Santhosh2313/Santhosh2313/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Santhosh2313/Santhosh2313/output/github-contribution-grid-snake.svg">
+  <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/Santhosh2313/Santhosh2313/output/github-contribution-grid-snake.svg">
+</picture>
+
+---
+
+# 🚧 What I'm Exploring
+
+```mermaid
+mindmap
+  root((Santhosh B))
+    Agentic AI
+      Multi-agent workflows
+      Tool-using assistants
+      Autonomous systems
+    Applied AI
+      RAG applications
+      LLM evaluation
+      Computer vision
+    Engineering
+      Clean APIs
+      Cloud deployment
+      Responsible AI
+    Open Source
+      Community projects
+      Developer tools
+      Knowledge sharing
+```
+
+---
+
+# 🧭 Current Focus
+
+| Now | Next |
+|---|---|
+| Building practical Generative AI applications | Deploying production-ready agent workflows |
+| Designing reliable RAG pipelines | Exploring multimodal AI systems |
+| Improving data structures and system design | Contributing more consistently to open source |
+| Developing clean Python projects | Turning prototypes into scalable products |
+
+---
+
+# 💡 Ideas Worth Building
+
+- AI copilots that understand project context, documentation, and developer intent
+- RAG systems that cite sources and provide transparent answers
+- Multi-agent tools for research, planning, testing, and software automation
+- Real-time computer vision applications for useful everyday problems
+- Small, accessible ML products that solve domain-specific challenges
+- Open-source templates that help beginners build responsible AI applications
+
+---
+
+# 🤝 Let's Collaborate
+
+I’m always interested in **open-source work, AI projects, hackathons, research ideas, and creative engineering challenges**. If you have an idea or want to improve an existing project, feel free to connect.
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/santhosh2313)
+[![Email](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:7sandy4444@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore_My_Work-6D28D9?style=for-the-badge)](https://santhosh2313.github.io)
+
+</div>
+
+---
+
 <div align="center">
 
 ## 🎯 Engineering Philosophy
 
 > **"Building intelligent software that is scalable, secure, maintainable, and capable of solving real-world problems through innovation."**
 
+<br>
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+
 </div>
-
----
-
-<!-- END OF PART 1 -->
